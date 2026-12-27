@@ -992,13 +992,11 @@
         any modification to a <a>selection</a>, the user agent must create a
         new <a>range</a> with suitable [=range/start=] and [=range/end=] of the
         <a>range</a> and associate the <a>selection</a> with this new
-        <a>range</a> (not modify the existing <a>range</a>), and set update
-        <a>selection</a>'s <a>direction</a> to <a>forwards</a> if the
-        [=range/start=] is [=boundary point/before=] or equal to the
-        [=range/end=], <a>backwards</a> if if the [=range/end=] is [=boundary
-        point/before=] the [=range/start=], or <a>directionless</a> if the
-        [=range/start=] and the [=range/end=] cannot be ordered due to the
-        platform convention.
+        <a>range</a> (not modify the existing <a>range</a>). The user agent
+        must update the <a>selection</a>'s <a>direction</a> as for a newly
+        created <a>selection</a>, using the order in which the user indicated
+        the boundary points. If platform conventions do not establish such an
+        order, the <a>selection</a> must be <a>directionless</a>.
       </p>
       <p>
         The user agent must not make a <a>selection</a> <a>empty</a> if it was
